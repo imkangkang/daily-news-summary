@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 11:13",
+  "updatedAt": "2026-12-01 18:30",
   "categories": {
     "politics": [
       {
@@ -55,6 +55,16 @@
     ],
     "economy": [
       {
+        "title": "经济学家管清友：必须要搞好A股，助推科技强国",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261201/49924279.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-01 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261201/88a40e47-d9cb-405e-95f6-1a4e274fe6a6.jpg"
+      },
+      {
         "title": "经济学家2027年宏观展望报告 基准情景稳定，下行风险犹存",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261126/49907754.html",
@@ -93,16 +103,6 @@
         },
         "publishedAt": "2026-11-23 00:00:00",
         "image": "https://img1.utuku.imgcdc.com/300x200/news/20261123/9c9ea871-0d39-49c0-a773-4880c95313a4.png"
-      },
-      {
-        "title": "经济保持增长 为什么有人感受不一样 个体体验差异明显",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261123/49896468.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-11-23 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261123/e841e93b-17fc-4532-ad7e-47065c5c21b0.jpg"
       }
     ],
     "military": [
@@ -211,54 +211,54 @@
     ],
     "world": [
       {
-        "title": "国际乒联混团世界杯中国队获两连胜 小组赛表现亮眼",
+        "title": "国际油价11月暴跌近21% 供应过剩预期加剧",
         "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261129/49917489.html",
+        "url": "https://news.china.com/socialgd/10000169/20261201/49924833.html",
         "source": {
           "name": "中华国际"
         },
-        "publishedAt": "2026-11-29 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261129/abe259c5-16b0-434a-bc1e-79ed656bf7a4.jpg"
+        "publishedAt": "2026-12-01 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261201/dfe8e0fb-608f-485d-b15c-a45dc2e06c56.jpg"
       },
       {
-        "title": "国际乒联主席：中国球迷是发展关键 引导球迷责任重大",
+        "title": "国际乒联公布最新世界排名：女单王曼昱、孙颖莎位列前二",
         "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261129/49916515.html",
+        "url": "https://news.china.com/socialgd/10000169/20261201/49924515.html",
         "source": {
           "name": "中华国际"
         },
-        "publishedAt": "2026-11-29 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261129/9f32dd7e-f990-4932-a735-9573919aaefc.jpg"
+        "publishedAt": "2026-12-01 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261201/ef5f4b5d-8ced-421a-8ca8-1b54f4d22b28.jpg"
       },
       {
-        "title": "国际金价继续下跌 金银价格承压显著",
+        "title": "国际刑警组织全体大会在香港开幕 全球警务共商合作新篇章",
         "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261127/49912695.html",
+        "url": "https://news.china.com/socialgd/10000169/20261201/49921938.html",
         "source": {
           "name": "中华国际"
         },
-        "publishedAt": "2026-11-27 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261127/32e49753-71e8-4d28-b1cf-4bfba0ffb080.jpg"
+        "publishedAt": "2026-12-01 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261201/b6e26ec4-fa66-4c1d-88f9-8051b55c0ba5.jpg"
       },
       {
-        "title": "国际人士：应敦促日本正视侵略历史 履行国际义务销毁化武",
+        "title": "国际油价或迎6月来首次月度下跌 供应过剩预期主导走势",
         "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261126/49910049.html",
+        "url": "https://news.china.com/socialgd/10000169/20261130/49921820.html",
         "source": {
           "name": "中华国际"
         },
-        "publishedAt": "2026-11-26 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261126/4bc33e11-4601-497d-94e3-1a90a2025a31.jpg"
+        "publishedAt": "2026-11-30 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261130/9f33ce30-8ef9-4707-9021-5c67f181c7da.jpg"
       },
       {
-        "title": "国际油价25日上涨",
+        "title": "国际乒联公布最新世界排名 国乒主力表现亮眼",
         "description": "",
-        "url": "https://news.china.com/international/1000/20261126/49910139.html",
+        "url": "https://news.china.com/socialgd/10000169/20261130/49921657.html",
         "source": {
           "name": "中华国际"
         },
-        "publishedAt": "2026-11-26 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261126/70dd20c5-31f2-4859-83f2-c8f377ca7ee1.jpg"
+        "publishedAt": "2026-11-30 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261130/eccbe318-1335-4e3c-8790-d069eb2bc3d9.jpg"
       }
     ]
   }

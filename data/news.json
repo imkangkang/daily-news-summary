@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 18:30",
+  "updatedAt": "2026-12-03 01:19",
   "categories": {
     "politics": [
       {
@@ -211,6 +211,26 @@
     ],
     "world": [
       {
+        "title": "国际刑警组织新增“银色通报” 助力跨境追赃",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261203/49930723.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-03 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261203/f91bf788-9ef9-4cc1-92e7-541f12b9e31b.jpg"
+      },
+      {
+        "title": "国际油价，大涨！霍尔木兹海峡事件推高油价",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261202/49927761.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-02 00:00:00",
+        "image": ""
+      },
+      {
         "title": "国际油价11月暴跌近21% 供应过剩预期加剧",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261201/49924833.html",
@@ -239,26 +259,6 @@
         },
         "publishedAt": "2026-12-01 00:00:00",
         "image": "https://img3.utuku.imgcdc.com/300x200/news/20261201/b6e26ec4-fa66-4c1d-88f9-8051b55c0ba5.jpg"
-      },
-      {
-        "title": "国际油价或迎6月来首次月度下跌 供应过剩预期主导走势",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261130/49921820.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-11-30 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261130/9f33ce30-8ef9-4707-9021-5c67f181c7da.jpg"
-      },
-      {
-        "title": "国际乒联公布最新世界排名 国乒主力表现亮眼",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261130/49921657.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-11-30 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261130/eccbe318-1335-4e3c-8790-d069eb2bc3d9.jpg"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 05:24",
+  "updatedAt": "2026-12-04 18:57",
   "categories": {
     "politics": [
       {
@@ -211,6 +211,16 @@
     ],
     "world": [
       {
+        "title": "国际油价显著下跌 跌幅超2.5%",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261204/50001009.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-04 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261204/b1b5323b-11bb-47a7-9b16-1f3a9a0337e1.jpg"
+      },
+      {
         "title": "国际刑警组织新增“银色通报” 助力跨境追赃",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261203/49930723.html",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-01 00:00:00",
         "image": "https://img3.utuku.imgcdc.com/300x200/news/20261201/ef5f4b5d-8ced-421a-8ca8-1b54f4d22b28.jpg"
-      },
-      {
-        "title": "国际刑警组织全体大会在香港开幕 全球警务共商合作新篇章",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261201/49921938.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-01 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261201/b6e26ec4-fa66-4c1d-88f9-8051b55c0ba5.jpg"
       }
     ]
   }

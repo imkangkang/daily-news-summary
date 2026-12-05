@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 18:57",
+  "updatedAt": "2026-12-05 11:28",
   "categories": {
     "politics": [
       {
@@ -211,6 +211,16 @@
     ],
     "world": [
       {
+        "title": "国际油价下跌：显著回落",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261204/50005085.html",
+        "source": {
+          "name": "中华社会"
+        },
+        "publishedAt": "2026-12-04 00:00:00",
+        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261204/00e23444-9ba4-4c09-8940-7a474a1d72b2.jpg"
+      },
+      {
         "title": "国际油价显著下跌 跌幅超2.5%",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261204/50001009.html",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-01 00:00:00",
         "image": "https://img3.utuku.imgcdc.com/300x200/news/20261201/dfe8e0fb-608f-485d-b15c-a45dc2e06c56.jpg"
-      },
-      {
-        "title": "国际乒联公布最新世界排名：女单王曼昱、孙颖莎位列前二",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261201/49924515.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-01 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261201/ef5f4b5d-8ced-421a-8ca8-1b54f4d22b28.jpg"
       }
     ]
   }

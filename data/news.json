@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 11:28",
+  "updatedAt": "2026-12-06 11:05",
   "categories": {
     "politics": [
       {
@@ -211,6 +211,26 @@
     ],
     "world": [
       {
+        "title": "国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空",
+        "description": "12月2日，酒泉卫星发射中心快舟十一号遥十运载火箭，将迪迩六号、迪迩十一号空间试验器组合体送入预定轨道。",
+        "url": "https://www.ithome.com/1/037/521.htm",
+        "source": {
+          "name": "IT家科学探索"
+        },
+        "publishedAt": "2026-12-05 19:00:08",
+        "image": "https://img.ithome.com/newsuploadfiles/thumbnail/2026/12/1037521_240.jpg?x-bce-process=image/format,f_auto"
+      },
+      {
+        "title": "国际“油荒”下中国为何不慌 能源安全布局显成效",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261205/50006580.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-05 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261205/6f54b7a7-01a3-4a56-a781-70807fcd5093.jpg"
+      },
+      {
         "title": "国际油价下跌：显著回落",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261204/50005085.html",
@@ -239,26 +259,6 @@
         },
         "publishedAt": "2026-12-03 00:00:00",
         "image": "https://img1.utuku.imgcdc.com/300x200/news/20261203/f91bf788-9ef9-4cc1-92e7-541f12b9e31b.jpg"
-      },
-      {
-        "title": "国际油价，大涨！霍尔木兹海峡事件推高油价",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261202/49927761.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-02 00:00:00",
-        "image": ""
-      },
-      {
-        "title": "国际油价11月暴跌近21% 供应过剩预期加剧",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261201/49924833.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-01 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261201/dfe8e0fb-608f-485d-b15c-a45dc2e06c56.jpg"
       }
     ]
   }

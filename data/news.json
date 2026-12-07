@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 11:05",
+  "updatedAt": "2026-12-07 11:09",
   "categories": {
     "politics": [
       {
@@ -211,6 +211,16 @@
     ],
     "world": [
       {
+        "title": "国际足联主席将现场观战足协杯决赛 深化中国足球合作交流",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261206/50008076.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-06 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261206/ae7e6934-335b-49be-ada7-daaf93684cc3.jpg"
+      },
+      {
         "title": "国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空",
         "description": "12月2日，酒泉卫星发射中心快舟十一号遥十运载火箭，将迪迩六号、迪迩十一号空间试验器组合体送入预定轨道。",
         "url": "https://www.ithome.com/1/037/521.htm",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-04 00:00:00",
         "image": "https://img3.utuku.imgcdc.com/300x200/news/20261204/b1b5323b-11bb-47a7-9b16-1f3a9a0337e1.jpg"
-      },
-      {
-        "title": "国际刑警组织新增“银色通报” 助力跨境追赃",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261203/49930723.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-03 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261203/f91bf788-9ef9-4cc1-92e7-541f12b9e31b.jpg"
       }
     ]
   }

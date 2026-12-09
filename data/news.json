@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-08 15:28",
+  "updatedAt": "2026-12-09 14:31",
   "categories": {
     "politics": [
+      {
+        "title": "政治局会议释放2027年八大关键信号 稳中求进以进促稳",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261208/50017680.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-08 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261208/42fbb2e6-b78d-4931-8cac-4255d3e09715.jpg"
+      },
       {
         "title": "政治局会议重磅部署：努力稳住房地产市场，重心转向平稳落地",
         "description": "",
@@ -41,16 +51,6 @@
         },
         "publishedAt": "2026-12-08 00:00:00",
         "image": ""
-      },
-      {
-        "title": "政治局会议对资本市场有何定调 稳市机制再强化",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261208/50014039.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-08 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261207/c0139af4-378e-4594-b656-3a565f27635b.jpg"
       }
     ],
     "economy": [
@@ -211,6 +211,16 @@
     ],
     "world": [
       {
+        "title": "国际奥协迎首位非洲籍主席 任期4年 贝拉夫当选感言真诚",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50019036.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-09 00:00:00",
+        "image": ""
+      },
+      {
         "title": "国际足联主席将现场观战足协杯决赛 深化中国足球合作交流",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261206/50008076.html",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-04 00:00:00",
         "image": "https://img0.utuku.imgcdc.com/300x200/news/20261204/00e23444-9ba4-4c09-8940-7a474a1d72b2.jpg"
-      },
-      {
-        "title": "国际油价显著下跌 跌幅超2.5%",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261204/50001009.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-04 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261204/b1b5323b-11bb-47a7-9b16-1f3a9a0337e1.jpg"
       }
     ]
   }

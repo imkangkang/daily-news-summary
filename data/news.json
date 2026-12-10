@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 14:31",
+  "updatedAt": "2026-12-10 18:14",
   "categories": {
     "politics": [
       {
@@ -159,6 +159,26 @@
     ],
     "tech": [
       {
+        "title": "科技向新 动能更新 创新引领未来",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50022870.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-09 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261209/0a2b1dc8-1061-4906-ba0d-797ddb577140.jpg"
+      },
+      {
+        "title": "科技互联网大事追踪：元宇宙领域首个国标立项；",
+        "description": "",
+        "url": "https://www.163.com/dy/article/LDNRFTNQ0519QIKK.html",
+        "source": {
+          "name": "网易科技"
+        },
+        "publishedAt": "2026-12-09 18:56:00",
+        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle9048cdd8684j00tprqe4004pd000sg00f6c.jpg&thumbnail=200y140&quality=100&type=jpg"
+      },
+      {
         "title": "科技早报 | 骑手准时拿工资需买“工资险”？美",
         "description": "",
         "url": "https://www.163.com/dy/article/LCQE7SNP0534A4SC.html",
@@ -187,29 +207,19 @@
         },
         "publishedAt": "2026-11-23 00:00:00",
         "image": "https://img0.utuku.imgcdc.com/300x200/news/20261123/ea045401-91f8-4380-8d90-ba4b145373d9.jpg"
-      },
-      {
-        "title": "科技赋能让小包裹“加速跑”",
-        "description": "",
-        "url": "https://news.china.com/domestic/945/20261121/49893028.html",
-        "source": {
-          "name": "中华国内"
-        },
-        "publishedAt": "2026-11-21 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261121/f4c2d5ef-eda9-4360-9f1d-1f72771fb58c.jpg"
-      },
-      {
-        "title": "科技厂商加码AI眼镜 产品研发路线持续分化",
-        "description": "",
-        "url": "https://www.163.com/dy/article/LC348REG0552C2FY.html",
-        "source": {
-          "name": "网易科技"
-        },
-        "publishedAt": "2026-11-19 07:29:00",
-        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1118%2F089043d7j00toov7v00dxd000p000ang.jpg&thumbnail=200y140&quality=100&type=jpg"
       }
     ],
     "world": [
+      {
+        "title": "国际人士：航展促进国际合作，规模创新高",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50021599.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-09 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261209/d9483dfa-ed0b-4118-a65e-b0321c1bc2f8.jpg"
+      },
       {
         "title": "国际奥协迎首位非洲籍主席 任期4年 贝拉夫当选感言真诚",
         "description": "",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-05 00:00:00",
         "image": "https://img3.utuku.imgcdc.com/300x200/news/20261205/6f54b7a7-01a3-4a56-a781-70807fcd5093.jpg"
-      },
-      {
-        "title": "国际油价下跌：显著回落",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261204/50005085.html",
-        "source": {
-          "name": "中华社会"
-        },
-        "publishedAt": "2026-12-04 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261204/00e23444-9ba4-4c09-8940-7a474a1d72b2.jpg"
       }
     ]
   }

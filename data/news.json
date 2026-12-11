@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 18:14",
+  "updatedAt": "2026-12-11 19:27",
   "categories": {
     "politics": [
       {
@@ -55,6 +55,26 @@
     ],
     "economy": [
       {
+        "title": "经济学家夏春：散户亏的钱，真被量化赚走了吗？ 交易者的最大对手是自己",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261211/50030829.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-11 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261211/a623c6f9-262f-4356-a290-ad7264196190.jpg"
+      },
+      {
+        "title": "经济转型抓手！房地产迎来新定位，控增量去库存，努力稳住楼市 构建新模式推动发展",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261211/50028575.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-11 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261211/faf0a755-10da-482c-8240-e14a56bf7ada.jpg"
+      },
+      {
         "title": "经济学家管清友：必须要搞好A股，助推科技强国",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261201/49924279.html",
@@ -83,26 +103,6 @@
         },
         "publishedAt": "2026-11-25 01:39:00",
         "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle5681fe4c411j00tp0p0j00ddd200nj00g5g00nj00g5.jpg&thumbnail=130y90&quality=100&type=jpg"
-      },
-      {
-        "title": "经济体量超过8个省会城市，“最强县级市”还在“狂飙”！",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261124/49902382.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-11-24 00:00:00",
-        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261124/deffa3e7-79bb-4f5f-8c9d-800b61d3d2bc.jpg"
-      },
-      {
-        "title": "经济增长为啥大家感受不一样 政策实招缩小“温差”",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261123/49898280.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-11-23 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261123/9c9ea871-0d39-49c0-a773-4880c95313a4.png"
       }
     ],
     "military": [

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 19:27",
+  "updatedAt": "2026-12-12 19:45",
   "categories": {
     "politics": [
       {
@@ -159,6 +159,16 @@
     ],
     "tech": [
       {
+        "title": "科技早报 | B站被约谈；黄仁勋：英伟达海外业务",
+        "description": "",
+        "url": "https://www.163.com/dy/article/LDUFPUCU0534A4SC.html",
+        "source": {
+          "name": "网易互联网"
+        },
+        "publishedAt": "2026-12-12 08:46:00",
+        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1212%2F0cc3db25j00tpwq4p000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
+      },
+      {
         "title": "科技向新 动能更新 创新引领未来",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261209/50022870.html",
@@ -197,19 +207,19 @@
         },
         "publishedAt": "2026-11-28 00:00:00",
         "image": "https://img0.utuku.imgcdc.com/300x200/news/20261128/a1e5f08b-c497-481f-b467-e1d45498957b.png"
-      },
-      {
-        "title": "科技股崩盘后华尔街聚焦对冲基金 市场情绪恐慌加剧",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261123/49898359.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-11-23 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261123/ea045401-91f8-4380-8d90-ba4b145373d9.jpg"
       }
     ],
     "world": [
+      {
+        "title": "国际能源署下调明年全球石油供应预期 供应不确定性上升",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261212/50034329.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-12 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261212/676f275f-3e5d-43d8-923e-69092249d6fd.jpg"
+      },
       {
         "title": "国际人士：航展促进国际合作，规模创新高",
         "description": "",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-05 19:00:08",
         "image": "https://img.ithome.com/newsuploadfiles/thumbnail/2026/12/1037521_240.jpg?x-bce-process=image/format,f_auto"
-      },
-      {
-        "title": "国际“油荒”下中国为何不慌 能源安全布局显成效",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261205/50006580.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-05 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261205/6f54b7a7-01a3-4a56-a781-70807fcd5093.jpg"
       }
     ]
   }

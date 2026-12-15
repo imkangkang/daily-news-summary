@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 17:54",
+  "updatedAt": "2026-12-15 23:57",
   "categories": {
     "politics": [
       {
@@ -211,6 +211,26 @@
     ],
     "world": [
       {
+        "title": "国际油价大跌5%创8月新低 多重因素施压油价",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261215/50045624.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-15 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261215/3f19abde-c282-403e-8386-7f5e7da05523.jpg"
+      },
+      {
+        "title": "国际社会期待G20峰会中国声音 求稳定谋发展促公平",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261214/50042225.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-14 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261214/ef1e9033-4f71-402a-bef1-9d153603c458.jpg"
+      },
+      {
         "title": "国际金价或创十多年来最大跌幅 年内下跌约16%",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261213/50035675.html",
@@ -239,26 +259,6 @@
         },
         "publishedAt": "2026-12-12 00:00:00",
         "image": "https://img1.utuku.imgcdc.com/300x200/news/20261212/676f275f-3e5d-43d8-923e-69092249d6fd.jpg"
-      },
-      {
-        "title": "国际人士：航展促进国际合作，规模创新高",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261209/50021599.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-09 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261209/d9483dfa-ed0b-4118-a65e-b0321c1bc2f8.jpg"
-      },
-      {
-        "title": "国际奥协迎首位非洲籍主席 任期4年 贝拉夫当选感言真诚",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261209/50019036.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-09 00:00:00",
-        "image": ""
       }
     ]
   }

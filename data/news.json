@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 23:57",
+  "updatedAt": "2026-12-16 17:44",
   "categories": {
     "politics": [
       {
@@ -55,6 +55,26 @@
     ],
     "economy": [
       {
+        "title": "经济全球化仍是时代大势 平等协商抵制单边主义",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261216/50050552.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-16 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261216/0f9d4e04-4411-4b57-bb6d-b1ca70aa9b77.jpg"
+      },
+      {
+        "title": "经济发展不断上“新” 激活产业创新潜能",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261216/50048990.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-16 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261216/84101b43-796b-43be-ac36-b08e9c8d7d8d.jpg"
+      },
+      {
         "title": "经济学家夏春：散户亏的钱，真被量化赚走了吗？ 交易者的最大对手是自己",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261211/50030829.html",
@@ -83,26 +103,6 @@
         },
         "publishedAt": "2026-12-01 00:00:00",
         "image": "https://img2.utuku.imgcdc.com/300x200/news/20261201/88a40e47-d9cb-405e-95f6-1a4e274fe6a6.jpg"
-      },
-      {
-        "title": "经济学家2027年宏观展望报告 基准情景稳定，下行风险犹存",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261126/49907754.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-11-26 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261125/d76808f5-8e85-43fc-9a94-d1482c8acef5.jpg"
-      },
-      {
-        "title": "经济下行期，港星都在努力“存肌肉”",
-        "description": "",
-        "url": "https://www.163.com/dy/article/LCHUJKMV051787EK.html",
-        "source": {
-          "name": "网易明星"
-        },
-        "publishedAt": "2026-11-25 01:39:00",
-        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle5681fe4c411j00tp0p0j00ddd200nj00g5g00nj00g5.jpg&thumbnail=130y90&quality=100&type=jpg"
       }
     ],
     "military": [

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 17:44",
+  "updatedAt": "2026-12-17 10:06",
   "categories": {
     "politics": [
       {
@@ -159,6 +159,26 @@
     ],
     "tech": [
       {
+        "title": "科技成果跨越从实验室到生产线的“死亡谷”",
+        "description": "",
+        "url": "https://news.china.com/domestic/945/20261217/50052721.html",
+        "source": {
+          "name": "中华国内"
+        },
+        "publishedAt": "2026-12-17 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261217/f9581c83-fb6c-44c3-b3d2-550698da8e78.png"
+      },
+      {
+        "title": "科技创新成为经济转型重要主线 推动消费与制造升级",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261216/50052479.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-16 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261216/e8ee0746-d045-4e38-90ee-ea0e638985ab.jpg"
+      },
+      {
         "title": "科技早报 | B站被约谈；黄仁勋：英伟达海外业务",
         "description": "",
         "url": "https://www.163.com/dy/article/LDUFPUCU0534A4SC.html",
@@ -187,29 +207,19 @@
         },
         "publishedAt": "2026-12-09 18:56:00",
         "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle9048cdd8684j00tprqe4004pd000sg00f6c.jpg&thumbnail=200y140&quality=100&type=jpg"
-      },
-      {
-        "title": "科技早报 | 骑手准时拿工资需买“工资险”？美",
-        "description": "",
-        "url": "https://www.163.com/dy/article/LCQE7SNP0534A4SC.html",
-        "source": {
-          "name": "网易互联网"
-        },
-        "publishedAt": "2026-11-28 08:46:00",
-        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1128%2F0cc3db25j00tp6ssp000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
-      },
-      {
-        "title": "科技加持让冬日美丽经济“一路生花”",
-        "description": "",
-        "url": "https://news.china.com/social/1007/20261128/49915043.html",
-        "source": {
-          "name": "中华社会"
-        },
-        "publishedAt": "2026-11-28 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261128/a1e5f08b-c497-481f-b467-e1d45498957b.png"
       }
     ],
     "world": [
+      {
+        "title": "国际油价急跌后反弹 地缘政治风险推高",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261216/50052101.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-16 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261216/73af0b69-c8a8-44b1-a085-053c5d8e8d86.jpg"
+      },
       {
         "title": "国际油价大跌5%创8月新低 多重因素施压油价",
         "description": "",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-13 00:00:00",
         "image": "https://img2.utuku.imgcdc.com/300x200/news/20261213/88bd3059-2c9b-4c9e-af09-defbece6caa8.jpg"
-      },
-      {
-        "title": "国际能源署下调明年全球石油供应预期 供应不确定性上升",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261212/50034329.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-12 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261212/676f275f-3e5d-43d8-923e-69092249d6fd.jpg"
       }
     ]
   }

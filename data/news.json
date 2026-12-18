@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 10:06",
+  "updatedAt": "2026-12-18 09:17",
   "categories": {
     "politics": [
       {
@@ -159,6 +159,26 @@
     ],
     "tech": [
       {
+        "title": "科技早报 | 快手因“幽灵外卖”被罚4.17亿元；T",
+        "description": "",
+        "url": "https://www.163.com/dy/article/LEDRT2OR0534A4SC.html",
+        "source": {
+          "name": "网易互联网"
+        },
+        "publishedAt": "2026-12-18 08:06:00",
+        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1218%2F0cc3db25j00tq7sa0000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
+      },
+      {
+        "title": "科技圈没看懂的WorkBuddy，先在县城街道办里跑",
+        "description": "",
+        "url": "https://www.163.com/dy/article/LECCL6Q50535ORBB.html",
+        "source": {
+          "name": "网易互联网"
+        },
+        "publishedAt": "2026-12-17 18:42:00",
+        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle50909537262j00tq6q1m00jxd200u000cxg01h200mu.jpg&thumbnail=200y140&quality=100&type=jpg"
+      },
+      {
         "title": "科技成果跨越从实验室到生产线的“死亡谷”",
         "description": "",
         "url": "https://news.china.com/domestic/945/20261217/50052721.html",
@@ -187,29 +207,29 @@
         },
         "publishedAt": "2026-12-12 08:46:00",
         "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1212%2F0cc3db25j00tpwq4p000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
-      },
-      {
-        "title": "科技向新 动能更新 创新引领未来",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261209/50022870.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-09 00:00:00",
-        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261209/0a2b1dc8-1061-4906-ba0d-797ddb577140.jpg"
-      },
-      {
-        "title": "科技互联网大事追踪：元宇宙领域首个国标立项；",
-        "description": "",
-        "url": "https://www.163.com/dy/article/LDNRFTNQ0519QIKK.html",
-        "source": {
-          "name": "网易科技"
-        },
-        "publishedAt": "2026-12-09 18:56:00",
-        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle9048cdd8684j00tprqe4004pd000sg00f6c.jpg&thumbnail=200y140&quality=100&type=jpg"
       }
     ],
     "world": [
+      {
+        "title": "国际油价走高，金银齐跌 油轮触雷事件加剧市场波动",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261217/50056318.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-17 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261217/6b93246f-6774-4a7f-946b-c98fad21a2ff.jpg"
+      },
+      {
+        "title": "国际奥委会批准2030年冬奥会参赛资格体系原则",
+        "description": "",
+        "url": "https://v.zhibo.tv/detail/headerline/1274364.html",
+        "source": {
+          "name": "中国体育"
+        },
+        "publishedAt": "2026-12-17 16:00:02",
+        "image": "https://file02.zhibo.tv/uploads/imgs/2026/12-17/aa67f513707b4ec9df43015e63fef907_540x360.png"
+      },
       {
         "title": "国际油价急跌后反弹 地缘政治风险推高",
         "description": "",
@@ -239,26 +259,6 @@
         },
         "publishedAt": "2026-12-14 00:00:00",
         "image": "https://img3.utuku.imgcdc.com/300x200/news/20261214/ef1e9033-4f71-402a-bef1-9d153603c458.jpg"
-      },
-      {
-        "title": "国际金价或创十多年来最大跌幅 年内下跌约16%",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261213/50035675.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-13 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261213/4a98714f-9e73-42cc-81cb-df952930d92d.jpg"
-      },
-      {
-        "title": "国际金价或将创下十多年来最大跌幅 年内下跌约16%",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261213/50035589.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-13 00:00:00",
-        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261213/88bd3059-2c9b-4c9e-af09-defbece6caa8.jpg"
       }
     ]
   }

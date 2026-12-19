@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 09:17",
+  "updatedAt": "2026-12-19 09:05",
   "categories": {
     "politics": [
       {
@@ -55,6 +55,16 @@
     ],
     "economy": [
       {
+        "title": "经济日报：房地产融资行稳更需提质 支撑新模式平稳落地",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261219/50061948.html",
+        "source": {
+          "name": "中华国内"
+        },
+        "publishedAt": "2026-12-19 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261219/beb1ff6e-6a5e-4345-939e-cc07ad08fae6.jpg"
+      },
+      {
         "title": "经济全球化仍是时代大势 平等协商抵制单边主义",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261216/50050552.html",
@@ -93,16 +103,6 @@
         },
         "publishedAt": "2026-12-11 00:00:00",
         "image": "https://img2.utuku.imgcdc.com/300x200/news/20261211/faf0a755-10da-482c-8240-e14a56bf7ada.jpg"
-      },
-      {
-        "title": "经济学家管清友：必须要搞好A股，助推科技强国",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261201/49924279.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-01 00:00:00",
-        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261201/88a40e47-d9cb-405e-95f6-1a4e274fe6a6.jpg"
       }
     ],
     "military": [
@@ -159,6 +159,16 @@
     ],
     "tech": [
       {
+        "title": "科技早报 | 微信回应安卓版可被攻破；英伟达新",
+        "description": "",
+        "url": "https://www.163.com/dy/article/LEGGIVLU0534A4SC.html",
+        "source": {
+          "name": "网易互联网"
+        },
+        "publishedAt": "2026-12-19 08:46:00",
+        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1219%2F0cc3db25j00tq9osp000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
+      },
+      {
         "title": "科技早报 | 快手因“幽灵外卖”被罚4.17亿元；T",
         "description": "",
         "url": "https://www.163.com/dy/article/LEDRT2OR0534A4SC.html",
@@ -197,19 +207,19 @@
         },
         "publishedAt": "2026-12-16 00:00:00",
         "image": "https://img1.utuku.imgcdc.com/300x200/news/20261216/e8ee0746-d045-4e38-90ee-ea0e638985ab.jpg"
-      },
-      {
-        "title": "科技早报 | B站被约谈；黄仁勋：英伟达海外业务",
-        "description": "",
-        "url": "https://www.163.com/dy/article/LDUFPUCU0534A4SC.html",
-        "source": {
-          "name": "网易互联网"
-        },
-        "publishedAt": "2026-12-12 08:46:00",
-        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1212%2F0cc3db25j00tpwq4p000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
       }
     ],
     "world": [
+      {
+        "title": "国际社会越来越重视中国是大势所趋 重回世界舞台中心",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261218/50059283.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-18 00:00:00",
+        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261218/22a3034c-bdf9-41b4-9ea8-d159e518c156.jpg"
+      },
       {
         "title": "国际油价走高，金银齐跌 油轮触雷事件加剧市场波动",
         "description": "",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-15 00:00:00",
         "image": "https://img3.utuku.imgcdc.com/300x200/news/20261215/3f19abde-c282-403e-8386-7f5e7da05523.jpg"
-      },
-      {
-        "title": "国际社会期待G20峰会中国声音 求稳定谋发展促公平",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261214/50042225.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-14 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261214/ef1e9033-4f71-402a-bef1-9d153603c458.jpg"
       }
     ]
   }

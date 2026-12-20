@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 09:05",
+  "updatedAt": "2026-12-20 08:35",
   "categories": {
     "politics": [
       {
@@ -211,6 +211,26 @@
     ],
     "world": [
       {
+        "title": "国际油价18日涨跌不一 纽约跌伦敦涨",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261219/50063154.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-19 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261219/30344be8-1c20-41ec-82fd-071eb6b42dbc.jpg"
+      },
+      {
+        "title": "国际贵金属期货普遍收跌 纽约期金跌逾1.5%期银跌近4%",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261219/50062746.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-19 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261219/ba5723ea-d379-4030-b6fd-426021563c68.jpg"
+      },
+      {
         "title": "国际社会越来越重视中国是大势所趋 重回世界舞台中心",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261218/50059283.html",
@@ -239,26 +259,6 @@
         },
         "publishedAt": "2026-12-17 16:00:02",
         "image": "https://file02.zhibo.tv/uploads/imgs/2026/12-17/aa67f513707b4ec9df43015e63fef907_540x360.png"
-      },
-      {
-        "title": "国际油价急跌后反弹 地缘政治风险推高",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261216/50052101.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-16 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261216/73af0b69-c8a8-44b1-a085-053c5d8e8d86.jpg"
-      },
-      {
-        "title": "国际油价大跌5%创8月新低 多重因素施压油价",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261215/50045624.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-15 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261215/3f19abde-c282-403e-8386-7f5e7da05523.jpg"
       }
     ]
   }

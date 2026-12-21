@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 08:35",
+  "updatedAt": "2026-12-21 08:59",
   "categories": {
     "politics": [
       {
@@ -159,6 +159,16 @@
     ],
     "tech": [
       {
+        "title": "科技周报｜微软云服务全球大面积宕机；TikTok回",
+        "description": "",
+        "url": "https://www.163.com/dy/article/LEJDLTNM0519DDQ2.html",
+        "source": {
+          "name": "网易互联网"
+        },
+        "publishedAt": "2026-12-20 11:53:00",
+        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1220%2F5c7977cej00tqbnhu0015d000sr00g6c.jpg&thumbnail=200y140&quality=100&type=jpg"
+      },
+      {
         "title": "科技早报 | 微信回应安卓版可被攻破；英伟达新",
         "description": "",
         "url": "https://www.163.com/dy/article/LEGGIVLU0534A4SC.html",
@@ -197,16 +207,6 @@
         },
         "publishedAt": "2026-12-17 00:00:00",
         "image": "https://img2.utuku.imgcdc.com/300x200/news/20261217/f9581c83-fb6c-44c3-b3d2-550698da8e78.png"
-      },
-      {
-        "title": "科技创新成为经济转型重要主线 推动消费与制造升级",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261216/50052479.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-16 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261216/e8ee0746-d045-4e38-90ee-ea0e638985ab.jpg"
       }
     ],
     "world": [

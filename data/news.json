@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 11:08",
+  "updatedAt": "2026-12-23 10:01",
   "categories": {
     "politics": [
       {
@@ -159,6 +159,16 @@
     ],
     "tech": [
       {
+        "title": "科技早报 | 京东向追觅注资，俞浩发文感谢；知",
+        "description": "",
+        "url": "https://www.163.com/dy/article/LEQNSK9S0534A4SC.html",
+        "source": {
+          "name": "网易互联网"
+        },
+        "publishedAt": "2026-12-23 08:06:00",
+        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle874339f7fe7j00tqg399003ad001jk00v9g.jpg&thumbnail=200y140&quality=100&type=jpg"
+      },
+      {
         "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
         "description": "最近几周，英伟达、甲骨文、Anthropic、OpenAI、谷歌母公司Alphabet、亚马逊以及微软纷纷发布了招聘信息，寻求能源交易员、合同谈判专家和工程师等人才。",
         "url": "https://www.ithome.com/1/045/400.htm",
@@ -197,19 +207,39 @@
         },
         "publishedAt": "2026-12-19 08:46:00",
         "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1219%2F0cc3db25j00tq9osp000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
-      },
-      {
-        "title": "科技早报 | 快手因“幽灵外卖”被罚4.17亿元；T",
-        "description": "",
-        "url": "https://www.163.com/dy/article/LEDRT2OR0534A4SC.html",
-        "source": {
-          "name": "网易互联网"
-        },
-        "publishedAt": "2026-12-18 08:06:00",
-        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1218%2F0cc3db25j00tq7sa0000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
       }
     ],
     "world": [
+      {
+        "title": "国际油价延续走高 美伊紧张局势升级",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261223/50075371.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-23 00:00:00",
+        "image": ""
+      },
+      {
+        "title": "国际空间站一冷却系统出故障 NASA称无需恐慌",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261223/50074981.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-23 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261223/a58e2161-4cab-4076-8e09-c419551cf115.jpg"
+      },
+      {
+        "title": "国际空间站一冷却系统出故障，NASA 考虑安排宇航员出舱维修",
+        "description": "国际空间站B回路冷却泵意外停机，NASA紧急关闭非必要设备以减轻A回路负担。宇航员安全无虞，但重启尝试均告失败，未来可能需通过太空行走更换故障设备。#国际空间站##NASA##太空行走#",
+        "url": "https://www.ithome.com/1/045/590.htm",
+        "source": {
+          "name": "IT家科学探索"
+        },
+        "publishedAt": "2026-12-22 15:00:09",
+        "image": "https://img.ithome.com/newsuploadfiles/thumbnail/2026/12/1045590_240.jpg?x-bce-process=image/format,f_auto"
+      },
       {
         "title": "国际乒联公布最新世界排名 榜首频繁易主",
         "description": "",
@@ -229,36 +259,6 @@
         },
         "publishedAt": "2026-12-21 17:00:17",
         "image": "https://n.sinaimg.cn/games/639/w400h239/20261221/4e8b-f36a8be847c880bb30a69edeab40024f.png"
-      },
-      {
-        "title": "国际油价黄金白银集体上涨 市场乐观情绪推动",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261221/50068807.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-21 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261221/abebd423-ec28-493a-a2de-d16867f232f7.jpg"
-      },
-      {
-        "title": "国际人士：中国为世界提供稳定性 彰显坚实韧性与发展潜力",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261221/50068361.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-21 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261221/17aa1992-0268-4b67-9964-22f632047f44.jpg"
-      },
-      {
-        "title": "国际首次！给太空设备做一台“微创手术”",
-        "description": "",
-        "url": "https://news.china.com/domestic/945/20261221/50067444.html",
-        "source": {
-          "name": "中华国内"
-        },
-        "publishedAt": "2026-12-21 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261221/6a9596b6-b84e-48b6-b432-eb561bca4b75.jpg"
       }
     ]
   }

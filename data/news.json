@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 10:18",
+  "updatedAt": "2026-12-25 10:17",
   "categories": {
     "politics": [
       {
@@ -211,6 +211,26 @@
     ],
     "world": [
       {
+        "title": "国际油价23日显著下跌",
+        "description": "",
+        "url": "https://news.china.com/international/1000/20261224/50081961.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-24 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261224/cc66d5e5-98d5-4df3-8d40-c3533fab233f.png"
+      },
+      {
+        "title": "国际油价23日大跌逾3% 中东局势缓和带动回落",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261224/50081056.html",
+        "source": {
+          "name": "中华国内"
+        },
+        "publishedAt": "2026-12-24 00:00:00",
+        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261224/efc4b0a5-2f06-427b-915c-eab4880e0c48.jpg"
+      },
+      {
         "title": "国际油价持续下跌 市场波动加剧",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261224/50079413.html",
@@ -239,26 +259,6 @@
         },
         "publishedAt": "2026-12-23 00:00:00",
         "image": "https://img0.utuku.imgcdc.com/300x200/news/20261223/5c7b2979-fb55-42ed-b73f-6f7a930e1411.jpg"
-      },
-      {
-        "title": "国际油价大涨，国际金价、银价下跌 市场情绪波动影响价格",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261223/50076488.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-23 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261223/3355491e-9531-48e7-8e6b-a09fdd91f029.jpg"
-      },
-      {
-        "title": "国际空间站冷却系统发生故障 紧急维修即将展开",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261223/50076182.html",
-        "source": {
-          "name": "中华社会"
-        },
-        "publishedAt": "2026-12-23 00:00:00",
-        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261223/2b5740b8-a200-4056-b86e-91e57d54f839.jpg"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 10:17",
+  "updatedAt": "2026-12-26 10:06",
   "categories": {
     "politics": [
       {
@@ -55,6 +55,16 @@
     ],
     "economy": [
       {
+        "title": "经济学家马光远痛批微短剧沉迷 精神鸦片消耗宝贵时间",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261225/50087632.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-25 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261225/37b7b3a7-639e-4aa3-aa10-f8a9844e491a.jpg"
+      },
+      {
         "title": "经济日报评哈尔滨濒死病猪事件 制度与人性的博弈",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261224/50079517.html",
@@ -93,16 +103,6 @@
         },
         "publishedAt": "2026-12-16 00:00:00",
         "image": "https://img2.utuku.imgcdc.com/300x200/news/20261216/0f9d4e04-4411-4b57-bb6d-b1ca70aa9b77.jpg"
-      },
-      {
-        "title": "经济发展不断上“新” 激活产业创新潜能",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261216/50048990.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-16 00:00:00",
-        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261216/84101b43-796b-43be-ac36-b08e9c8d7d8d.jpg"
       }
     ],
     "military": [
@@ -159,6 +159,16 @@
     ],
     "tech": [
       {
+        "title": "科技早报 | 京东提前发放2026年终奖：绩效A+获1",
+        "description": "",
+        "url": "https://www.163.com/dy/article/LF2HC0AR0534A4SC.html",
+        "source": {
+          "name": "网易互联网"
+        },
+        "publishedAt": "2026-12-26 08:46:00",
+        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1226%2F0cc3db25j00tqmngp000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
+      },
+      {
         "title": "科技早报 | 京东向追觅注资，俞浩发文感谢；知",
         "description": "",
         "url": "https://www.163.com/dy/article/LEQNSK9S0534A4SC.html",
@@ -197,19 +207,29 @@
         },
         "publishedAt": "2026-12-20 11:53:00",
         "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1220%2F5c7977cej00tqbnhu0015d000sr00g6c.jpg&thumbnail=200y140&quality=100&type=jpg"
-      },
-      {
-        "title": "科技早报 | 微信回应安卓版可被攻破；英伟达新",
-        "description": "",
-        "url": "https://www.163.com/dy/article/LEGGIVLU0534A4SC.html",
-        "source": {
-          "name": "网易互联网"
-        },
-        "publishedAt": "2026-12-19 08:46:00",
-        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1219%2F0cc3db25j00tq9osp000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
       }
     ],
     "world": [
+      {
+        "title": "国际金价银价，齐涨！美元指数下跌助推贵金属价格",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261225/50087856.html",
+        "source": {
+          "name": "中华国内"
+        },
+        "publishedAt": "2026-12-25 00:00:00",
+        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261225/2122cfac-270b-423f-8758-776911f524c7.jpg"
+      },
+      {
+        "title": "国际足联高管之妻起诉纽约豪华酒店",
+        "description": "",
+        "url": "https://sports.sina.com.cn/china/2026-12-25/doc-inkfieny0991914.shtml",
+        "source": {
+          "name": "新浪足球"
+        },
+        "publishedAt": "2026-12-25 12:00:04",
+        "image": "https://n.sinaimg.cn/sports/transform/111/w535h376/20261225/bcc9-8e28a39dc36882c86cec9cbe23f5eeee.png"
+      },
       {
         "title": "国际油价23日显著下跌",
         "description": "",
@@ -239,26 +259,6 @@
         },
         "publishedAt": "2026-12-24 00:00:00",
         "image": "https://img1.utuku.imgcdc.com/300x200/news/20261224/0b7fb0a4-b05e-4c5b-88fd-0d33abd0dd36.jpg"
-      },
-      {
-        "title": "国际油价下挫，美油失守85美元 黄金白银拉升",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261223/50077835.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-23 00:00:00",
-        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261223/92945606-7fc5-4282-adf0-d3a397c69482.jpg"
-      },
-      {
-        "title": "国际油价22日显著上涨 新华社报道",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261223/50077089.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-23 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261223/5c7b2979-fb55-42ed-b73f-6f7a930e1411.jpg"
       }
     ]
   }

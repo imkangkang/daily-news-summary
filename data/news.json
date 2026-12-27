@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 10:06",
+  "updatedAt": "2026-12-27 09:17",
   "categories": {
     "politics": [
       {
@@ -159,6 +159,16 @@
     ],
     "tech": [
       {
+        "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
+        "description": "多位企业负责人认为，光会给ChatGPT或Claude写提示词，很难在求职时脱颖而出。雇主希望员工具备批判性思维、创造力和判断力，懂得如何用好这些工具。最具竞争优势的求职者，是能把自身能力与技术技能结合起来的人。",
+        "url": "https://www.ithome.com/1/047/805.htm",
+        "source": {
+          "name": "IT家人工智能"
+        },
+        "publishedAt": "2026-12-26 11:00:06",
+        "image": "https://img.ithome.com/newsuploadfiles/thumbnail/2026/12/1047805_240.jpg?x-bce-process=image/format,f_auto"
+      },
+      {
         "title": "科技早报 | 京东提前发放2026年终奖：绩效A+获1",
         "description": "",
         "url": "https://www.163.com/dy/article/LF2HC0AR0534A4SC.html",
@@ -197,16 +207,6 @@
         },
         "publishedAt": "2026-12-21 00:00:00",
         "image": ""
-      },
-      {
-        "title": "科技周报｜微软云服务全球大面积宕机；TikTok回",
-        "description": "",
-        "url": "https://www.163.com/dy/article/LEJDLTNM0519DDQ2.html",
-        "source": {
-          "name": "网易互联网"
-        },
-        "publishedAt": "2026-12-20 11:53:00",
-        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1220%2F5c7977cej00tqbnhu0015d000sr00g6c.jpg&thumbnail=200y140&quality=100&type=jpg"
       }
     ],
     "world": [

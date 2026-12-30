@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 12:09",
+  "updatedAt": "2026-12-30 10:31",
   "categories": {
     "politics": [
       {
@@ -159,6 +159,16 @@
     ],
     "tech": [
       {
+        "title": "科技工作者共话创新成果 展现浦东创新活力",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261230/50100773.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-30 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261230/485060e0-d7b0-42d1-b2cc-db033a30567f.jpg"
+      },
+      {
         "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
         "description": "多位企业负责人认为，光会给ChatGPT或Claude写提示词，很难在求职时脱颖而出。雇主希望员工具备批判性思维、创造力和判断力，懂得如何用好这些工具。最具竞争优势的求职者，是能把自身能力与技术技能结合起来的人。",
         "url": "https://www.ithome.com/1/047/805.htm",
@@ -197,19 +207,19 @@
         },
         "publishedAt": "2026-12-22 00:00:08",
         "image": "https://img.ithome.com/newsuploadfiles/thumbnail/2026/12/1045400_240.jpg?x-bce-process=image/format,f_auto"
-      },
-      {
-        "title": "科技部发文给机器人立规矩 伦理治理迈上新阶段",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261221/50068520.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-21 00:00:00",
-        "image": ""
       }
     ],
     "world": [
+      {
+        "title": "国际法专家：应警惕日本扩军备武动向",
+        "description": "",
+        "url": "https://news.china.com/international/1000/20261230/50100776.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-30 00:00:00",
+        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261230/d1fefc24-f561-47d1-aaa5-d71b1a218259.jpg"
+      },
       {
         "title": "国际社会谴责美国对古巴的军事行动",
         "description": "",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-25 12:00:04",
         "image": "https://n.sinaimg.cn/sports/transform/111/w535h376/20261225/bcc9-8e28a39dc36882c86cec9cbe23f5eeee.png"
-      },
-      {
-        "title": "国际油价23日显著下跌",
-        "description": "",
-        "url": "https://news.china.com/international/1000/20261224/50081961.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-24 00:00:00",
-        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261224/cc66d5e5-98d5-4df3-8d40-c3533fab233f.png"
       }
     ]
   }

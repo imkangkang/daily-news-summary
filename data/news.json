@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 10:31",
+  "updatedAt": "2026-12-31 10:19",
   "categories": {
     "politics": [
       {
@@ -55,6 +55,16 @@
     ],
     "economy": [
       {
+        "title": "经济日报：世界动荡中国不慌 稳中求进显韧性",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50105830.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-31 00:00:00",
+        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261231/b4edfe5f-694b-45d4-9e42-3e664a2d4699.jpg"
+      },
+      {
         "title": "经济学家马光远痛批微短剧沉迷 精神鸦片消耗宝贵时间",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261225/50087632.html",
@@ -93,16 +103,6 @@
         },
         "publishedAt": "2026-12-19 00:00:00",
         "image": "https://img1.utuku.imgcdc.com/300x200/news/20261219/beb1ff6e-6a5e-4345-939e-cc07ad08fae6.jpg"
-      },
-      {
-        "title": "经济全球化仍是时代大势 平等协商抵制单边主义",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261216/50050552.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-16 00:00:00",
-        "image": "https://img2.utuku.imgcdc.com/300x200/news/20261216/0f9d4e04-4411-4b57-bb6d-b1ca70aa9b77.jpg"
       }
     ],
     "military": [
@@ -159,6 +159,26 @@
     ],
     "tech": [
       {
+        "title": "科技巨头承认破坏性扫描纸质书训练AI 引发版权争议",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50105453.html",
+        "source": {
+          "name": "中华社会"
+        },
+        "publishedAt": "2026-12-31 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261231/7712a53b-d685-4acb-bc26-b1a47aae795f.jpg"
+      },
+      {
+        "title": "科技巨头竞相招聘公关人才，试图说服社区居民接纳数据中心",
+        "description": "Anthropic、OpenAI、Meta、谷歌、亚马逊和微软的招聘信息显示，科技业“六巨头”都在美国各地的数据中心附近招募公关人员，不少岗位的名称都是“社区联络经理”。",
+        "url": "https://www.ithome.com/1/049/682.htm",
+        "source": {
+          "name": "IT家人工智能"
+        },
+        "publishedAt": "2026-12-30 15:00:06",
+        "image": "https://img.ithome.com/newsuploadfiles/thumbnail/2026/12/1049682_240.jpg?x-bce-process=image/format,f_auto"
+      },
+      {
         "title": "科技工作者共话创新成果 展现浦东创新活力",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261230/50100773.html",
@@ -187,29 +207,19 @@
         },
         "publishedAt": "2026-12-26 08:46:00",
         "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1226%2F0cc3db25j00tqmngp000cd0009c005uc.jpg&thumbnail=200y140&quality=100&type=jpg"
-      },
-      {
-        "title": "科技早报 | 京东向追觅注资，俞浩发文感谢；知",
-        "description": "",
-        "url": "https://www.163.com/dy/article/LEQNSK9S0534A4SC.html",
-        "source": {
-          "name": "网易互联网"
-        },
-        "publishedAt": "2026-12-23 08:06:00",
-        "image": "https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle874339f7fe7j00tqg399003ad001jk00v9g.jpg&thumbnail=200y140&quality=100&type=jpg"
-      },
-      {
-        "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
-        "description": "最近几周，英伟达、甲骨文、Anthropic、OpenAI、谷歌母公司Alphabet、亚马逊以及微软纷纷发布了招聘信息，寻求能源交易员、合同谈判专家和工程师等人才。",
-        "url": "https://www.ithome.com/1/045/400.htm",
-        "source": {
-          "name": "IT家人工智能"
-        },
-        "publishedAt": "2026-12-22 00:00:08",
-        "image": "https://img.ithome.com/newsuploadfiles/thumbnail/2026/12/1045400_240.jpg?x-bce-process=image/format,f_auto"
       }
     ],
     "world": [
+      {
+        "title": "国际专家质疑美方所谓古巴无人机威胁 技术有限难成威胁",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261230/50102601.html",
+        "source": {
+          "name": "中华社会"
+        },
+        "publishedAt": "2026-12-30 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261230/62221d4d-64a7-44d0-9b8f-e3d976074426.jpg"
+      },
       {
         "title": "国际法专家：应警惕日本扩军备武动向",
         "description": "",
@@ -249,16 +259,6 @@
         },
         "publishedAt": "2026-12-25 00:00:00",
         "image": "https://img0.utuku.imgcdc.com/300x200/news/20261225/2122cfac-270b-423f-8758-776911f524c7.jpg"
-      },
-      {
-        "title": "国际足联高管之妻起诉纽约豪华酒店",
-        "description": "",
-        "url": "https://sports.sina.com.cn/china/2026-12-25/doc-inkfieny0991914.shtml",
-        "source": {
-          "name": "新浪足球"
-        },
-        "publishedAt": "2026-12-25 12:00:04",
-        "image": "https://n.sinaimg.cn/sports/transform/111/w535h376/20261225/bcc9-8e28a39dc36882c86cec9cbe23f5eeee.png"
       }
     ]
   }

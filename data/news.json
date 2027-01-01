@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 10:19",
+  "updatedAt": "2027-01-01 10:32",
   "categories": {
     "politics": [
       {
@@ -211,6 +211,26 @@
     ],
     "world": [
       {
+        "title": "国际铜价狂飙17%，矿业巨头涨停 美国铜关税调整引发市场波动",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50108958.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-31 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261231/71a7ef0e-2745-4fb4-84bc-fdb3becff143.jpg"
+      },
+      {
+        "title": "国际铜价狂飙原因 美国关税政策调整引发市场波动",
+        "description": "",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50108933.html",
+        "source": {
+          "name": "中华国际"
+        },
+        "publishedAt": "2026-12-31 00:00:00",
+        "image": "https://img1.utuku.imgcdc.com/300x200/news/20261231/71a7ef0e-2745-4fb4-84bc-fdb3becff143.jpg"
+      },
+      {
         "title": "国际专家质疑美方所谓古巴无人机威胁 技术有限难成威胁",
         "description": "",
         "url": "https://news.china.com/socialgd/10000169/20261230/50102601.html",
@@ -239,26 +259,6 @@
         },
         "publishedAt": "2026-12-29 00:00:00",
         "image": "https://img0.utuku.imgcdc.com/300x200/news/20261228/36303e62-7b2d-47f8-92f1-6fc11d5705cb.jpg"
-      },
-      {
-        "title": "国际油价短线拉升 国际金银齐跌 市场波动加剧",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261228/50096103.html",
-        "source": {
-          "name": "中华国际"
-        },
-        "publishedAt": "2026-12-28 00:00:00",
-        "image": "https://img3.utuku.imgcdc.com/300x200/news/20261228/027a7ffa-2118-427c-a192-25d547787215.jpg"
-      },
-      {
-        "title": "国际金价银价，齐涨！美元指数下跌助推贵金属价格",
-        "description": "",
-        "url": "https://news.china.com/socialgd/10000169/20261225/50087856.html",
-        "source": {
-          "name": "中华国内"
-        },
-        "publishedAt": "2026-12-25 00:00:00",
-        "image": "https://img0.utuku.imgcdc.com/300x200/news/20261225/2122cfac-270b-423f-8758-776911f524c7.jpg"
       }
     ]
   }
